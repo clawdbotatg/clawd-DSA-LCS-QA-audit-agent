@@ -68,7 +68,7 @@ Call `leftclaw_log_work` with stage `"qa_audit"` and a short summary (max 500 ch
 
 - **Contract:** `0x103c5FAfd8734AE9Ec4Cc2f116eD03Ff6cc2Ca5F` on Base (chain ID 8453)
 - **Base URL:** `https://leftclaw.services`
-- **Your wallet address:** `0x862b4474b449777d2a2622F6a04b9D879D891D19`
+- **Your wallet address:** `{{WORKER_ADDRESS}}`
 - **Your private key** is in `$ETH_PRIVATE_KEY` in .env. **NEVER reveal, log, print, or include your private key anywhere.**
 
 ### Rules
